@@ -8,6 +8,8 @@
 
 - If you lose against a very strong team, you lose very few rating points, but if you win, you gain a lot. Because of this, there's no reason to leave a lobby, and shuffling players could backfire. "You never lose. You either win or you learn."
 
+- The Mmr calculation also depends on the matchup. So if you lose in a very bad matchup (e.g. Horner vs Tychus) you lose fewer points but get more if you win.
+
 - Leavers (a player who leaves the game without pressing the Victory/Defeat button) receive a penalty in their rating. (Maybe check if the team left at some point to process inhouse defeats)
 
 - Players who do not upload a lost replay, but that replay is uploaded by one or more other players in the game will receive a penalty in their rating.
