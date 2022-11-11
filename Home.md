@@ -21,5 +21,10 @@ A patch with a lot of changes for a lot of commanders released at 2020-07-28
 ## Quits
 The creator of the replay left the game without pressing the Victory/Defeat button at the end of the game. Possible reasons are rage quit, game crash or disconnect.
 
+## Replay Player Colors
+- blue: Uploader
+- green: [MVP](#mvp)
+- red: [Leaver](#leaver)
+
 ## Uploaders
 The player who created and uploaded the replay
