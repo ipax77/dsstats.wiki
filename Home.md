@@ -1,6 +1,16 @@
 Welcome to the dsstats wiki!
 
+# Benefits
+
+* The source code for the website and the desktop app are open source. So you always know where your data is stored and what is happening with it. No third party is involved ([AGPL-v3](https://en.wikipedia.org/wiki/GNU_Affero_General_Public_License))
+* The desktop app can run offline and you'll see your local stats. You must give your express consent for uploading.
+* The replays are decoded locally and only the essence is transmitted to the server. So instead of uploading 1GB of raw replay files, you only need to upload ~10MB
+
 # Glossary
+
+## Breakpoint
+
+A replay contains the information of each player's last spawn (units with location and upgrades). Replay length permitting, there is the same information at the 5 minute, 10 minute and 15 minute marks.
 
 ## Default Filter
 Replays with the following attributes:
