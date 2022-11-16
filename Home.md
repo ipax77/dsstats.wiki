@@ -1,10 +1,14 @@
 Welcome to the dsstats wiki!
 
-# Benefits
+# Features
 
-* The source code for the website and the desktop app are open source. So you always know where your data is stored and what is happening with it. No third party is involved ([AGPL-v3](https://en.wikipedia.org/wiki/GNU_Affero_General_Public_License))
-* The desktop app can run offline and you'll see your local stats. You must give your express consent for uploading.
+* The code for the website and the desktop app are [open source](https://en.wikipedia.org/wiki/Open_source). So you always know where your data is stored and what is happening with it.([AGPL-v3](https://en.wikipedia.org/wiki/GNU_Affero_General_Public_License))
+* The data is from the community for the community, no other parties are involved.
+* The desktop app can run offline and you'll see your local stats. You must give your express consent to upload anything.
 * The replays are decoded locally and only the essence is transmitted to the server. So instead of uploading 1GB of raw replay files, you only need to upload ~10MB
+
+## Immediate feedback after every game
+![replay](images/replay.gif)
 
 # Glossary
 
