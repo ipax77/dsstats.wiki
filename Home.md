@@ -10,6 +10,11 @@ Welcome to the dsstats wiki!
 ## Immediate feedback after every game
 ![replay](images/replay.gif)
 
+## [Builds](https://dsstats.pax77.org/builds) for every matchup
+
+See the top players average unit composition for every matchup
+![Builds](images/builds.gif)
+
 # Glossary
 
 ## Breakpoint
