@@ -4,7 +4,7 @@ Welcome to the dsstats wiki!
 
 * The code for the website and the desktop app are [open source](https://en.wikipedia.org/wiki/Open_source). So you always know where your data is stored and what is happening with it.([AGPL-v3](https://en.wikipedia.org/wiki/GNU_Affero_General_Public_License))
 * The data is from the community for the community, no other parties are involved.
-* The desktop app can run offline and you'll see your local stats. You must give your express consent to upload anything.
+* The desktop app can run offline and you'll see your local stats. You must give your express consent to upload the replay data.
 * The replays are decoded locally and only the essence is transmitted to the server. So instead of uploading 1GB of raw replay files, you only need to upload ~10MB
 
 ## Immediate feedback after every game
@@ -24,15 +24,15 @@ A replay contains the information of each player's last spawn (units with locati
 ## Default Filter
 Replays with the following attributes:
 * Lasts at least 5 minutes
-* No Leavers - no one left the game at least 90 seconds before the end
+* No [Leaver](#leaver)s
 * Has 6 players - 3 vs 3
-* Does have a result - the creator pressed the Victory/Defeat button
+* Does have a result - at least one [uploader](#uploaders) pressed the Victory/Defeat button
 
 ## Leaver
-A player who leaves the game at least 90 seconds before the end
+A player who leaves the game earlier than 90 seconds before the end
 
 ## MVP
-Most Valuable Player - the player who killed the most army value
+Most Valuable Player - the player who killed the highest army value
 
 ## Patch 2.60
 A patch with a lot of changes for a lot of commanders released at 2020-07-28
@@ -41,7 +41,7 @@ A patch with a lot of changes for a lot of commanders released at 2020-07-28
 The creator of the replay left the game without pressing the Victory/Defeat button at the end of the game. Possible reasons are rage quit, game crash or disconnect.
 
 ## Replay Player Colors
-- blue: Uploader
+- blue: [Uploader](#uploaders)
 - green: [MVP](#mvp)
 - red: [Leaver](#leaver)
 
