@@ -9,7 +9,7 @@ If the uploader exits the game without pressing the Victory/Defeat button we det
 
 Based on thease factors we generate a 'RageQuitScore' wich defines if we count the replay as lost for the uploader.
 
-You can check the corrected [replays](https://dsstats.pax77.org/replays) with the "Adjusted" toggle. Adjusted replys mark the winner team as purple.
+You can check the corrected [replays](https://dsstats.pax77.org/replays) with the "Adjusted" toggle. Adjusted replays mark the winner team as purple.
 
 ![AdjustedReplay](images/adjustedreplay.png)
 
