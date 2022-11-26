@@ -2,6 +2,8 @@
 
 - Player ratings serve as an indicator and do not represent a very accurate strength of a player.
 
+- Our Mmr system is not a "grind" system. The rating represents the current strength of a player independent of the number of total games. After like ~200 games the rating should be reliable.
+
 - Player rating can change drastically if another player uploads all of their replays. This player rating will be adjusted, as well as all ratings of players with/against this player.
 
 - Your apps local Mmr is most likely different from the websites Mmr, which includes all replays in the calculation
