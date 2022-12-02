@@ -31,6 +31,9 @@ Replays with the following attributes:
 ## Leaver
 A player who leaves the game earlier than 90 seconds before the end
 
+## MaxLeaver
+The maximum amount of time the game lasts with at least one [Leaver](#leaver)
+
 ## MVP
 Most Valuable Player - the player who killed the highest army value
 
