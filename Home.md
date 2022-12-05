@@ -48,5 +48,8 @@ The creator of the replay left the game without pressing the Victory/Defeat butt
 - green: [MVP](#mvp)
 - red: [Leaver](#leaver)
 
+## TE Map
+Direct Strike's "Tournament Edition" is primarily used for tournament and in-house play. It has a special timer that ends the game after 40 minutes and lets the team with the most collected minerals win. And it allows observers.
+
 ## Uploaders
 The player who created and uploaded the replay
