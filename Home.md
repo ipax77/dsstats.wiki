@@ -31,6 +31,9 @@ Replays with the following attributes:
 ## Leaver
 A player who leaves the game earlier than 90 seconds before the end
 
+## Matchup
+Matchup defines the Commanders spawning at the same time. In a 3vs3 game you have 3 matchups, position 1 vs position 4, position 2 vs position 5 and position 3 vs position 6.
+
 ## MaxLeaver
 The maximum amount of time the game lasts with at least one [Leaver](#leaver)
 
