@@ -12,7 +12,7 @@ Welcome to the dsstats wiki!
 
 ## [Builds](https://dsstats.pax77.org/builds) for every [matchup](#matchup)
 
-See the top players average unit composition for every matchup
+See the top players average unit composition for every [matchup](#matchup)
 ![Builds](images/builds.gif)
 
 # Glossary
