@@ -1,21 +1,8 @@
 # How to Install the App
 
-TL;DR
+[<img src="images/store.png" alt="store" width="200"/>](https://www.microsoft.com/store/apps/9NNNMB503HN5)
 
-To contribute with your own replays download and install the msix from the [latest release](https://github.com/ipax77/dsstats/releases/latest)
-
-Please follow the install instructions from Microsoft: [Installing the app](https://learn.microsoft.com/en-us/dotnet/maui/windows/deployment/publish-cli#installing-the-app)
-
-## Certificate
-
-Microsoft is protecting your computer from malicious programs, so you can’t just download a program and double click it for installation. 
-
-There are multiple options for a developer to distribute their software:
-* Ask for administration permission.  This means – if the user is granting the permission – the developer or any person with access to the developers toolkit can do what ever they want (including installing the software)
-* Install trusted developer certificate. This means – if the user is installing the certificate – the user is able to install software developed by this developer. The software does not need administration permissions and is restricted to its use case.
-* Claim a trusted certificate from a trusted certificate store for ~500€/a which will be automatically installed when installing the software. This certificate can be revoked by Microsoft if the software is doing something malicious or the developer stops paying for it.
-
-We decide for the time being for the 2nd option. If the app is successful, the 3rd option is not impossible. See the [Why not an auto-uploader](#why-not-an-auto-uploader) section why the first option is not suitable.
+Go to the Microsoft Store and install the [sc2dsstats app](https://www.microsoft.com/store/apps/9NNNMB503HN5) for free.
 
 ## Why not an auto-uploader
 
