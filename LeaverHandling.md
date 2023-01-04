@@ -7,14 +7,14 @@ In order to make the rating system as fair as possible, we adjust the rating num
 **\* Open for discussion - not implemented, yet \***
 
 ## Clean Replay
-![clean](images/LeaverHandling/clean.png)
+![clean](images/leaverHandling/clean.png)
 
 * Normal 3v3 replay - full rating applied
 * The Commanders and CommandersHeroic game modes count for the Cmdr rating
 * The Standard game mode counts for the Std rating
 
 ## One Leaver
-![standard](images/LeaverHandling/standard.png)
+![standard](images/leaverHandling/standard.png)
 
 * One player left the game 90 seconds before the end of the game
 * The two players on the leaver team usually have a significant advantage because of better stacking potential
@@ -22,7 +22,7 @@ In order to make the rating system as fair as possible, we adjust the rating num
 * **The change in player rating for the other players is halved**
 
 ## Leaver on both teams
-![both](images/LeaverHandling/leaverOnBothTeams.png)
+![both](images/leaverHandling/leaverOnBothTeams.png)
 
 * One player left the game 90 seconds before the end of the game on each team
 * For the leaver players, the game counts as a loss (full score)
