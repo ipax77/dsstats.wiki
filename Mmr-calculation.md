@@ -24,11 +24,11 @@
 ## Rating Types
 Currently two different rating types are calculated. If the games contain [leavers](https://github.com/ipax77/dsstats/wiki#leaver), they will be given [special treatment](https://github.com/ipax77/dsstats/wiki/LeaverHandling)
 
-### Cmdr3v3
+### Commanders 3v3
 * Playercount 6 (3v3)
 * Game modes Commanders and CommandersHeroic
 
-### Std3v3
+### Standard 3v3
 * Playercount 6 (3v3)
 * Game mode Standard
 
