@@ -21,6 +21,17 @@
 
 - **In any case, don't feel pressured while using the app. If you are too afraid of losing rating points, you should create a second account and always play on the account with the lowest rating (switch to the other once you beat the rating).**
 
+## Rating Types
+Currently two different rating types are calculated. If the games contain [leavers](wiki#leaver), they will be given [special treatment](wiki/LeaverHandling)
+
+### Cmdr3v3
+* Playercount 6 (3v3)
+* Game modes Commanders and CommandersHeroic
+
+### Std3v3
+* Playercount 6 (3v3)
+* Game mode Standard
+
 ## Features
 - The backbone of the MMR-system is a very popular formula called "ELO".
     It compares 2 teams strength and based on that your mmr-change is calulated.
