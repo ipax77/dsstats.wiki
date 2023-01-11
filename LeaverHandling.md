@@ -4,7 +4,7 @@
 This can also be exploited, for example, by a pre-made team of three, where one player leaves the game to give the other two a better chance of winning.
 In order to make the rating system as fair as possible, we adjust the rating numbers in these cases.
 
-**\* Open for discussion - not implemented, yet \***
+**\* Open for discussion \***
 
 ## Clean Replay
 ![clean](images/leaverHandling/clean.png)
