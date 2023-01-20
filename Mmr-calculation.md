@@ -27,10 +27,20 @@ Currently two different rating types are calculated. If the games contain [leave
 ### Commanders 3v3
 * Playercount 6 (3v3)
 * Game modes Commanders and CommandersHeroic
+* Not TE map
 
 ### Standard 3v3
 * Playercount 6 (3v3)
 * Game mode Standard
+* Not TE map
+
+### Cmdrs 3v3 TE
+* Playercount 6 (3v3)
+* Game modes Commanders TE map
+
+### Std 3v3 TE
+* Playercount 6 (3v3)
+* Game mode Standard TE map
 
 ## Features
 - The backbone of the MMR-system is a very popular formula called "ELO".
