@@ -51,8 +51,19 @@ The creator of the replay left the game without pressing the Victory/Defeat butt
 - green: [MVP](#mvp)
 - red: [Leaver](#leaver)
 
+## Stats
+
+### StatsMode
+
+* Winrate - Shows the winrate of each commander - if you select a commander it show this commanders winrate vs the others
+* Timeline - Shows the winrate development of the selected commander over the selected Time Period
+* MVP - Shows how often a commander killed the most army value in the game
+* Synergy - Shows the winrate of the selected commander with the others on the same team
+* Count - Number of games played for each commander
+* Duration - Winrate based on the games duration
+
 ## TE Map
 Direct Strike's "Tournament Edition" is primarily used for tournament and in-house play. It has a special timer that ends the game after 40 minutes and lets the team with the most collected minerals win. And it allows observers.
 
 ## Uploaders
-The player who created and uploaded the replay
+The player who created and uploaded the replay. The toggle shows either 'uploaders only' or 'all' (including the uploaders)
