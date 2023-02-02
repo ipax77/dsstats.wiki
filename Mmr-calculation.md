@@ -20,7 +20,7 @@
   Alternatively there will be some kind of decay over time to prevent Players from camping on a Rating.
 
 - **In any case, don't feel pressured while using the app. If you are too afraid of losing rating points, you should create a second account and always play on the account with the lowest rating (switch to the other once you beat the rating).
-To help improving the systems accuracy, please don’t make more than 2 accounts (smurfs), to prevent inaccurate rating. You are hurting the other players rating and it can also backfire on your main-account’s rating later on.**
+To prevent inaccurate rating, please don’t make more than 2 accounts (smurfs). You are hurting the other players rating and it can also backfire on your main-account’s rating later on.**
 
 ## Rating Types
 Currently four different rating types are calculated. If the games contain [leavers](https://github.com/ipax77/dsstats/wiki#leaver), they will be given [special treatment](https://github.com/ipax77/dsstats/wiki/LeaverHandling)
