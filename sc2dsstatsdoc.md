@@ -3,6 +3,8 @@
 
 The desktop app can run offline and you'll see your local stats. You must give your express consent to upload the replay data.
 
+[YouTube - How to install](https://youtu.be/g6Oya8hjIww)
+
 ## Installation
 
 [<img src="images/store.png" alt="store" width="200"/>](https://www.microsoft.com/store/apps/9NNNMB503HN5)
