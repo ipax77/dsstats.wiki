@@ -43,6 +43,9 @@ Most Valuable Player - the player who killed the highest army value
 ## Patch 2.60
 A patch with a lot of changes for a lot of commanders released at 2020-07-28
 
+## Patch 2.71
+Fixed patch from 2023-01-01 for Han&Horner beeing too strong - released at 2023-01-22
+
 ## Quits
 The creator of the replay left the game without pressing the Victory/Defeat button at the end of the game. Possible reasons are rage quit, game crash or disconnect.
 
