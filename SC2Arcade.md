@@ -9,4 +9,6 @@ We are using Standard, Commanders and HeroicCommander replays with 6 players (3v
 
 ## Limitations
 
-SC2Arcade uses Blizzard's public API and combines the information to get the full lobby data and game results. Due to some glitches on both sides, ~20% of lobbies are currently missing. SC2Arcade is working to improve this.
+SC2Arcade uses Blizzard's public API and combines the information to get the full lobby data and game results.
+Lobbies with match result are availabe since (2021-02-01).
+Due to some glitches on both sides, ~20% of lobbies are currently missing. SC2Arcade is working to improve this.
