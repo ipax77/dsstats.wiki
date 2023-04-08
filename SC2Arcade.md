@@ -1,0 +1,12 @@
+
+# SC2Arcade Data
+
+[SC2Arcade](https://sc2arcade.com/) does provide SC2 arcade lobby information with match results [GitHub](https://github.com/sc2-arcade-watcher). Thank you very much for providing this awesome data!
+
+## Filter
+
+We are using Standard, Commanders and HeroicCommander replays with 6 players (3v3), only. Current regions used are NA and EU (KR will come soon).
+
+## Limitations
+
+SC2Arcade uses Blizzard's public API and combines the information to get the full lobby data and game results. Due to some glitches on both sides, ~20% of lobbies are currently missing. SC2Arcade is working to improve this.
