@@ -4,7 +4,7 @@
 This can also be exploited, for example, by a pre-made team of three, where one player leaves the game to give the other two a better chance of winning.
 In order to make the rating system as fair as possible, we adjust the rating numbers in these cases.
 
-**\* Open for discussion \***
+By minimizing the impact of leavers on the overall experience, we aim to create an environment where the occurrence of such behavior is strongly discouraged. This approach maintains fairness and ensures that the integrity of the game is preserved for all participants, regardless of whether they are on the team with the leaver or not.
 
 ## Clean Replay
 ![clean](images/leaverHandling/clean.png)
