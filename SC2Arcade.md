@@ -5,12 +5,12 @@
 
 ## Filter
 
-We are using Standard, Commanders and HeroicCommander replays with 6 players (3v3), only. Current regions used are NA and EU (KR will come soon).
+We are using Standard, Commanders and HeroicCommander replays with 6 players (3v3), only.
 
 ## Limitations
 
 SC2Arcade uses Blizzard's public API and combines the information to get the full lobby data and game results.
-Lobbies with match result are availabe since (2021-02-01).
+Public lobbies with match result are availabe since (2021-02-01).
 
 ## Features to come
 
