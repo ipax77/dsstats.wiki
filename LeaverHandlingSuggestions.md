@@ -69,3 +69,12 @@ In order to make the rating system as fair as possible, we adjust the rating num
 * **The change in player rating for the loser team is halved**
 * This rule is also applied on games with three or more leavers.
 
+# Result (2023-05-14)
+
+![Ladder](images/leaverHandling/newleaverhandling.jpg)
+
+![Ladder](images/leaverHandling/newleaverhandlingindividual.png)
+
+Given that the changes being implemented apply universally to all players and that individual player ranks would not be significantly affected, I still believe it is preferable to maintain the current approach of handling leavers, albeit with a reduced impact on all players. The ultimate goal is to discourage any instances of players leaving games on either team.
+
+By minimizing the impact of leavers on the overall experience, we aim to create an environment where the occurrence of such behavior is strongly discouraged. This approach maintains fairness and ensures that the integrity of the game is preserved for all participants, regardless of whether they are on the team with the leaver or not.
