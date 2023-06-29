@@ -5,7 +5,7 @@
 
 ## Filter
 
-We are using Standard, Commanders and HeroicCommander replays with 6 players (3v3), only.
+We are using Standard, Commanders and HeroicCommander replays with 6 players (3v3) and mininmum duration of 5 minutes, only.
 
 ## Limitations
 
