@@ -28,6 +28,9 @@ Replays with the following attributes:
 * Has 6 players - 3 vs 3
 * Does have a result - at least one [uploader](#uploaders) pressed the Victory/Defeat button
 
+## Expectation to win (Exp2Win)
+'Expectation to win' is a numerical value representing the likelihood of winning a game based on the difference in ratings between two teams in an Elo rating system; it serves as a crucial factor in determining the magnitude of rating changes following a match.
+
 ## Leaver
 A player who leaves the game earlier than 90 seconds before the end
 
@@ -70,3 +73,6 @@ Direct Strike's "Tournament Edition" is primarily used for tournament and in-hou
 
 ## Uploaders
 The player who created and uploaded the replay. The toggle shows either 'uploaders only' or 'all' (including the uploaders)
+
+## Win Probability Range
+'Win Probability Range' is a filtering feature that enables the selection of games within a desired range of win probabilities, based on the [expectation to win](#expectation-to-win-exp2win) values in an Elo rating system. The offset determines the proximity of the teams, with a smaller offset indicating closer matchups. For example, setting an offset of 10 would filter games where both teams have a win probability between 40% and 60%. This indicates a close matchup where the teams are considered to be nearly evenly matched in terms of strength.
