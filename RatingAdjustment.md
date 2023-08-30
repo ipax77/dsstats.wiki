@@ -11,6 +11,6 @@ In order to ensure the integrity of our leaderboard, we implemented a cleanup pr
 
 * Visibility of Rating Alterations: Any rating alterations made due to this cleanup process will be clearly visible in the player's profile, allowing for transparency and accountability.
 
-* Once the player is uploading again the adjustments are removed.
+* Once the player is uploading again the adjustments are removed. Updates every night at 3 AM UTC
 
 By implementing this cleanup procedure, we aim to maintain a clean and reasonable leaderboard that accurately reflects the current skill levels of active players while accommodating those who may temporarily step away.
