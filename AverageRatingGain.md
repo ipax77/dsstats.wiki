@@ -38,7 +38,7 @@ In summary, the Elo-based rating system assesses player performance in 3 vs. 3 m
 * Average Rating Gain takes into account the strength of each team and the individual players' skill levels.
 * If Team 1 has higher-rated players using Dehaka, and the system expects Team 1 to win (let's say an expectation to win > 50%), the Average Rating Gain for Dehaka on Team 1 would be positive. This is because Dehaka contributed to an outcome that exceeded expectations.
 * Conversely, if Team 2 has stronger players using Dehaka, and the system expects Team 2 to win (expectation to win < 50%), the Average Rating Gain for Dehaka on Team 2 would also be positive because Dehaka helped achieve an outcome that defied expectations.
-In both cases, Average Rating Gain provides a more accurate assessment of Dehaka's impact. It recognizes that Dehaka's contribution can lead to positive rating gains when expectations are exceeded and negative rating gains when expectations are not met.
+* In both cases, Average Rating Gain provides a more accurate assessment of Dehaka's impact. It recognizes that Dehaka's contribution can lead to positive rating gains when expectations are exceeded and negative rating gains when expectations are not met.
 
 This nuanced approach ensures that commanders are evaluated not just based on whether they win or lose but on how they influence the match's outcome relative to the expectations set by the skill levels of the players involved. It results in a more precise and informative metric for evaluating commander performance in multiplayer games.
 
