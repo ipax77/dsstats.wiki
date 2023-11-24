@@ -34,7 +34,6 @@ The main function of the sc2dsstats app is to decode Starcraft II Direct Strike 
 If desired, this information can be uploaded to the website [dsstats.pax77.org](https://dsstats.pax77.org) to generate global statistics.
 
 The app is developed with dotnet MAUI Blazor as a fan project which [started in 2018](https://www.reddit.com/r/dotnetcore/comments/dap9dj/my_way_to_net_core_30/). 
-Since 2022 there are not only statistics about the commanders, but also, thanks to Firestorm, about the players.
 
 The app and the website use the same code, except that the website uses the data from all uploaders.
 
