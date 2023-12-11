@@ -10,14 +10,9 @@
 
 - If you lose against a very strong team, you lose very few rating points, but if you win, you gain a lot. Because of this, there's no reason to leave a lobby, and shuffling players could backfire. "You never lose. You either win or you learn."
 
-- The Mmr calculation will also depend on the matchup in a future version. So if you lose in a very bad matchup (e.g. Horner vs Tychus) you lose fewer points but get more if you win.
-
-- **Leavers (a player who leaves the game without pressing the Victory/Defeat button) receive a penalty in their rating. (Maybe check if the team left at some point to process inhouse defeats)**
+- **Leavers (a player who leaves the game without pressing the Victory/Defeat button) receive a penalty in their rating. 
 
 - **Players who do not upload a lost replay, but that replay is uploaded by one or more other players in the game will receive a penalty in their rating.**
-
-- The MMR will be seasonal. (currently we think about 6 Months, up for testing)
-  Alternatively there will be some kind of decay over time to prevent Players from camping on a Rating.
 
 - **In any case, don't feel pressured while using the app. If you are too afraid of losing rating points, you should create a second account and always play on the account with the lowest rating (switch to the other once you beat the rating).**
 
@@ -69,6 +64,3 @@ Currently four different rating types are calculated. If the games contain [leav
   - The Confidence increases and decreases after each game accordingly:
     - if the difference of the expected Result and the actual Result (1=win, 0=loss) is bigger than the current Confidence = increase
     - if the difference of the expected Result and the actual Result (1=win, 0=loss) is smaller than the current Confidence = decrease
-
-## Features to come
-- (matchup dependent) => The MMR calculation will depend on the matchup. So if you lose in a very bad matchup (e.g. Horner vs Tychus) you lose fewer points but get more if you win.
