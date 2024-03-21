@@ -7,9 +7,9 @@ To update the GitHub Version 0.3.x to the Microsoft Store Version without redeco
 2. Go to Settings and scroll to the bottom
 ![backup](images/backup.png)
 3. Press the "Backup your database" button. This will create a dsstatsBackup..zip file on your Desktop
-4. Go to the Microsoft Store and install the [sc2dsstats app](https://www.microsoft.com/store/apps/9NNNMB503HN5) for free.
+4. Go to the Microsoft Store and install the [sc2dsstats app](https://apps.microsoft.com/detail/9nnnmb503hn5) for free.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<img src="images/store.png" alt="store" width="100"/>](https://www.microsoft.com/store/apps/9NNNMB503HN5)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<img src="images/store.png" alt="store" width="100"/>](https://apps.microsoft.com/detail/9nnnmb503hn5)
 
 5. Open the sc2dsstats app, go to Settings and press the "Restore from Backup" button and select the dsstatsBackup..zip file located on your Desktop.
 
