@@ -15,7 +15,7 @@ Let’s say:
 * **Commander A** is played frequently by highly skilled players and has a 70% winrate. However, its rating gain is low because these players are expected to win most of the time.
 * **Commander B** is played often by less experienced players and has only a 40% winrate. Despite this, it shows a positive rating gain because players using Commander B are still able to win some games against stronger opponents, which results in larger Elo rating increases for those wins.
 
-In this example, Commander B's higher average rating gain suggests that it has the potential to perform better than its winrate implies, especially in skilled hands.
+In this example, Commander B's higher average rating gain suggests that it has the potential to perform better than its winrate implies.
 
 ## Conclusion
 By using an Elo-based system, the commander ratings are more robust, accurate, and meaningful. They reflect the true impact of commanders in a competitive environment, factoring in skill discrepancies and giving a clearer picture of a commander's potential beyond just winrate percentages. This approach encourages a more nuanced understanding of commander performance, aligning player expectations more closely with reality.
