@@ -8,12 +8,12 @@ Welcome to the dsstats wiki!
 * The replays are decoded locally and only the essence is transmitted to the server. So instead of uploading 1GB of raw replay files, you only need to upload ~10MB
 
 ## Immediate feedback after every game
-![replay](images/replay.gif)
+![replay](images/replay.png)
 
 ## [Builds](https://dsstats.pax77.org/builds) for every [matchup](#matchup)
 
 See the top players average unit composition for every [matchup](#matchup)
-![Builds](images/builds.gif)
+![Builds](images/builds.png)
 
 # Glossary
 
