@@ -1,19 +1,25 @@
+# Cheat Detection and Fairness Checks
 
-# Cheat detection
+dsstats tries to keep ratings fair by detecting replay patterns that can distort results.
 
-To keep the rating system as fair as possible we do scan the data for possible manipulations.
+## Rage quit or disconnect
 
-## Rage Quit / Disconnect
+If the uploader leaves without pressing Victory or Defeat, dsstats can determine the likely result from replay information such as income, army value, kills, middle control, and game state near the end.
 
-If the uploader exits the game without pressing the Victory/Defeat button we determine the result based on the teams income, army, and kills difference as well as the last team that held the middle and its duration.
+When a replay result is corrected this way, the website can mark it as adjusted. Adjusted replay views use a purple winner-team marker.
 
-Based on thease factors we generate a 'RageQuitScore' wich defines if we count the replay as lost for the uploader.
+![Adjusted replay](images/adjustedreplay.png)
 
-You can check the corrected [replays](https://dsstats.pax77.org/replays) with the "Adjusted" toggle. Adjusted replays mark the winner team as purple.
+## Missing lost uploads
 
-![AdjustedReplay](images/adjustedreplay.png)
+dsstats can compare uploaded games and look for cases where a player appears in a lost replay uploaded by someone else, but did not upload the loss themselves.
 
-## No upload
+This cannot catch every missing replay, but repeated patterns can be detected and used for rating fairness.
 
-We regularly check for lost replays involving an uploader who didn't upload it themselves. We are aware that we may not catch all of them, but if they regulary delete / not upload lost replays we do. 
-The penalty is still up for debate, but we already have solid evidence that some (top) players are doing it.
+## Leaver behavior
+
+Leaving changes team balance in Direct Strike, sometimes in ways that can be abused. See [Leaver Handling](LeaverHandling) for how those games are scored.
+
+## Why this matters
+
+Ratings are only useful if the data is honest enough. These checks are intended to reduce incentives to hide losses, quit selectively, or manipulate the replay pool.

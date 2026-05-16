@@ -1,69 +1,67 @@
-# Mmr calculation rules
+# MMR Calculation Rules
 
-- Player ratings serve as an indicator and do not represent a very accurate strength of a player.
+Player ratings are an indicator of current strength. They are not a perfect measurement, but they are more useful than raw winrate because they account for the strength of both teams.
 
-- Our Mmr system is not a "grind" system. The rating represents the current skill of a player independent of the number of total games. After like ~100 games the rating should be reliable.
+Ratings are calculated on the dsstats server. The desktop app and browser PWA do not calculate or maintain their own local MMR anymore; they receive rating values from the server when online.
 
-- Player ratings can change drastically if another player uploads all of their replays. This player rating will be adjusted, as well as all ratings of players with/against this player.
+dsstats uses Elo-style team ratings. Winning against a stronger team gives more rating than winning against a weaker team. Losing against a stronger team costs less than losing against a weaker team.
 
-- Your apps local Mmr is most likely different from the websites Mmr, which includes all replays in the calculation.
+## Important rules
 
-- If you lose against a very strong team, you lose very few rating points, but if you win, you gain a lot. Because of this, there's no reason to leave a lobby, and shuffling players could backfire. "You never lose. You either win or you learn."
+- Ratings are server-side only.
+- Apps can decode and store replay data locally, but rating values come from the server.
+- Apps need server data to show player ratings, replay rating changes, and session rating progress.
+- Ratings can change when older replays are uploaded, because past games may add missing opponents, teammates, or results to the server rating history.
+- Ratings are not meant to be a grind system. After enough games, the rating should represent current skill more than total game count.
+- Leaving, disconnecting, rage quitting, and missing lost uploads can receive special handling to keep ratings fair.
+- Close games are expected to move rating more symmetrically. Upsets move rating more strongly.
 
-- **Leavers (a player who leaves the game without pressing the Victory/Defeat button) receive a penalty in their rating. 
+## App behavior
 
-- **Players who do not upload a lost replay, but that replay is uploaded by one or more other players in the game will receive a penalty in their rating.**
+The desktop app and PWA still decode replays locally and can keep local replay history. That local data is useful for replay browsing and upload workflows.
 
-- **In any case, don't feel pressured while using the app. If you are too afraid of losing rating points, you should create a second account and always play on the account with the lowest rating (switch to the other once you beat the rating).**
+MMR is different: ratings are produced by the server rating pipeline from the shared replay dataset. When the app shows a rating, rating gain, expectation to win, or session rating progress, it is using server-provided rating data.
 
+If the app is offline, local replay data can still be available, but current server ratings and rating changes may not be.
 
-## Rating Types
-Currently four different rating types are calculated. If the games contain [leavers](https://github.com/ipax77/dsstats/wiki#leaver), they will be given [special treatment](https://github.com/ipax77/dsstats/wiki/LeaverHandling)
+## Rating types
 
 ### All
-* All Direct Strike Games since 2021-02-01
 
-### Commanders 3v3
-* Playercount 6 (3v3)
-* Game modes Commanders and CommandersHeroic
-* Not TE map
+All supported Direct Strike game modes since SC2Arcade public match data became available on 2021-02-01. In current dsstats versions this is the broadest rating pool and includes more than only the old 3v3 commander/standard split.
 
-### Standard 3v3
-* Playercount 6 (3v3)
-* Game mode Standard
-* Not TE map
+### Commanders
 
-### Cmdrs 3v3 TE
-* Playercount 6 (3v3)
-* Game modes Commanders TE map
+- Player count 6, 3v3.
+- Game modes Commanders and CommandersHeroic.
+- Non-TE map.
 
-### Std 3v3 TE
-* Playercount 6 (3v3)
-* Game mode Standard TE map
+### Standard
 
-## Features
-- The backbone of the MMR-system is a very popular formula called "ELO".
-    It compares 2 teams strength and based on that your mmr-change is calulated.
-    - win vs worse enemies = small MMR gain
-    - win vs better enemies = big MMR gain
-    - loss vs worse enemies = big MMR loss
-    - loss vs better enemies = small MMR loss
+- Player count 6, 3v3.
+- Game mode Standard.
+- Non-TE map.
 
-- Consistency:
-  - Every player gets a value from 0 to 1. (start at 0)
-  - The Consistency in-directly influences how much a player's rating changes:
-    - big Consistency = small MMR change
-    - small Consistency = big MMR change
-  - The Consistency increases and decreases after each game accordingly:
-    - if the match result equals the expectation of who will win = increase
-    - if the match result doesn't equal the expectation of who will win = decrease
-  - It is meant to smooth the rating and decrease big jumps for unexpected wins or losses.
+### CommandersTE
 
-- Confidence:
-  - Every player gets a value from 0 to 1. (start at 0)
-  - The Confidence directly influences how much a player's rating changes:
-    - big Confidence = small MMR change
-    - small Confidence = big MMR change
-  - The Confidence increases and decreases after each game accordingly:
-    - if the difference of the expected Result and the actual Result (1=win, 0=loss) is bigger than the current Confidence = increase
-    - if the difference of the expected Result and the actual Result (1=win, 0=loss) is smaller than the current Confidence = decrease
+- Player count 6, 3v3.
+- Commanders games on Tournament Edition map.
+
+### StandardTE
+
+- Player count 6, 3v3.
+- Standard games on Tournament Edition map.
+
+## Leavers
+
+Games with leavers are still useful, but they can distort rating because the remaining players can gain stacking or control advantages. dsstats applies [special leaver handling](LeaverHandling) instead of treating all leaver games as normal clean games.
+
+## Consistency and confidence
+
+The rating system tracks stabilizing values so ratings do not jump endlessly from single results.
+
+Consistency reduces rating movement when a player's results are predictable. Confidence helps control rating movement as more evidence is collected. Newer or less certain ratings can move more than established ratings.
+
+## Expectation to win
+
+Expectation to win is the estimated win chance based on server ratings for both teams. It is also useful as a filter: limiting stats to near-even games can reduce noise from heavily stacked lobbies.

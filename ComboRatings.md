@@ -1,17 +1,28 @@
-# Combined dsstats and SC2Arcade ratings
+# Combined dsstats and SC2Arcade Ratings
 
-While SC2Arcade provides [nearly perfect information](https://github.com/ipax77/dsstats/wiki/SC2Arcade) about the players' strength, it lacks data on the commanders played and whether someone [left the game before it ended](https://github.com/ipax77/dsstats/wiki/LeaverHandling).
+Combined ratings use both dsstats replay uploads and public SC2Arcade match data.
 
-On the other hand, DSStats offers complete information about the commanders played and identifies players who left the game prematurely but lacks information about the non-uploader player's strength.
+## Why combine them?
 
-The combined ratings aim to merge the strengths of both datasets, striving to generate the most accurate commander statistics possible.
+SC2Arcade provides broad public lobby match history and results. That helps estimate player strength even when no dsstats uploader was in the game.
+
+dsstats uploads provide details that SC2Arcade does not have, especially commanders, builds, replay-player data, leavers, and replay-derived details.
+
+Together they create stronger player and commander statistics than either source can provide alone.
+
+## Strengths
+
+- More games for rating context.
+- Better strength estimates for players who appear in public lobbies.
+- Commander-aware stats from dsstats replay data.
+- Leaver-aware handling from replay information.
 
 ## Limitations
 
-* SC2Aracde match infos have been available since February 1, 2021, only.
-* SC2Arcade data may not be 100% accurate regarding match information. Some match results might be incorrect, and certain match infos could be missing.
-* During the combining process, there is a possibility of duplicated match results.
-* The combined ratings are calculated once a day, specifically around 3 AM UTC.
-* A combined rating is assigned to a player only if they are known by dsstats, meaning they have appeared at least once in an uploaded replay.
+- SC2Arcade public match data starts on 2021-02-01.
+- Private lobbies are not fully represented in SC2Arcade data.
+- TE games are often private, so TE ratings rely more heavily on dsstats replay uploads.
+- Imported match data can contain missing or incorrect matches.
+- Combining data can produce small inaccuracies, especially for individual players with limited data.
 
-As a result, individual player ratings may have slight inaccuracies, but for commander ratings, the combined dataset proves to be more than sufficient and significantly superior to dsstats on its own.
+For commander stats, the combined dataset is still much stronger than dsstats uploads alone because it improves team-strength context.
