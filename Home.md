@@ -35,6 +35,7 @@ See [Privacy Policy](privacypolicy) for the short version.
 
 - [Installation](Installation) - choose the desktop app, browser PWA, website upload, or service.
 - [Desktop app documentation](sc2dsstatsdoc) - current Windows app workflow.
+- [DS Build](DS-Build) - recreate or visually compose a spawn and build it in the Direct Strike Tutorial map.
 - [Website guide](Website) - public site pages and filters.
 - [mydsstats PWA guide](Mydsstats-PWA) - browser replay workflow.
 - [MMR calculation rules](Mmr-calculation) - rating types and rating behavior.

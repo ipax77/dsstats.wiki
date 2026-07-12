@@ -14,6 +14,7 @@ Best for:
 - Automatic decoding after games.
 - Local offline stats.
 - Session progress while playing.
+- DS Build automation for recreating DS-FEN spawns in the Direct Strike Tutorial map.
 - Optional automatic upload after consent.
 
 Requirements:
