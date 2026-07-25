@@ -38,6 +38,8 @@ See [Privacy Policy](privacypolicy) for the short version.
 - [DS Build](DS-Build) - recreate or visually compose a spawn and build it in the Direct Strike Tutorial map.
 - [Website guide](Website) - public site pages and filters.
 - [mydsstats PWA guide](Mydsstats-PWA) - browser replay workflow.
+- [Replay scan and special unit counts](Replay-Scan-and-Special-Counts) - understand
+  scan badges and commander-specific `total/special` unit values.
 - [MMR calculation rules](Mmr-calculation) - rating types and rating behavior.
 - [Leaver Handling](LeaverHandling) - how games with leavers are scored.
 - [InHouse Sessions](InHouse-Sessions) - private session workflow, match suggestions, replay upload, and closed-session review.

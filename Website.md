@@ -44,6 +44,7 @@ Use it to check:
 - Teams, commanders, game mode, duration, and result.
 - Rating changes.
 - Replay timeline/build information when available.
+- [Scan usage and special unit counts](Replay-Scan-and-Special-Counts).
 - Adjusted or special-case replays.
 
 ![website replays page](images/website-replays.png)

@@ -27,6 +27,8 @@ Decoded replay data can be stored locally and, if upload is enabled, sent to dss
 ## Replays
 
 The Replays page shows locally decoded browser replays and lets you inspect replay details.
+Replay builds can also show [scan usage and commander-specific special unit
+counts](Replay-Scan-and-Special-Counts).
 
 ## My Profiles
 
