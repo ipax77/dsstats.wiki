@@ -12,6 +12,7 @@ The project is open source under AGPL-v3. The data is contributed by players and
 - [mydsstats PWA](https://mydsstats.pax77.org) - browser app for decoding and managing your own Direct Strike replays.
 - [Microsoft Store app](https://apps.microsoft.com/detail/9nnnmb503hn5) - Windows desktop app with automatic replay detection and session progress.
 - [Source code](https://github.com/ipax77/dsstats) - current dsstats repository.
+- [History](History) - from the 2018 Perl prototype to the current .NET platform.
 - [Windows service](https://github.com/ipax77/dsstats.service) - background replay upload service for set-and-forget setups.
 
 ## What dsstats can do
@@ -37,6 +38,7 @@ See [Privacy Policy](privacypolicy) for the short version.
 - [Desktop app documentation](sc2dsstatsdoc) - current Windows app workflow.
 - [DS Build](DS-Build) - recreate or visually compose a spawn and build it in the Direct Strike Tutorial map.
 - [Website guide](Website) - public site pages and filters.
+- [2026 Year in Review](2026-Year-in-Review) - which games count and how global records and personal recaps are calculated.
 - [mydsstats PWA guide](Mydsstats-PWA) - browser replay workflow.
 - [Replay scan and special unit counts](Replay-Scan-and-Special-Counts) - understand
   scan badges and commander-specific `total/special` unit values.

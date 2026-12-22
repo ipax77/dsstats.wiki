@@ -8,6 +8,8 @@ The public website at [dsstats.pax77.org](https://dsstats.pax77.org) shows globa
 
 The dashboard gives a quick overview of recent activity, game mode distribution, top commanders, and top player ratings.
 
+See [2026 Year in Review](2026-Year-in-Review) to find your recap and learn how dsstats picks replay highlights, streaks, allies and rivals.
+
 ## Winrate
 
 [Winrate](https://dsstats.pax77.org/winrate) contains the main commander stat views.
